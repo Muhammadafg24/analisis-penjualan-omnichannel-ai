@@ -1,0 +1,152 @@
+{
+  "periode": "Januari - Juni 2026",
+  "total_baris_bersih": 502,
+  "total_order_selesai": 460,
+  "total_order_dibatalkan": 27,
+  "total_order_retur": 15,
+  "total_revenue_bersih": 64539000,
+  "aov": 140302,
+  "cancel_rate_pct": 5.4,
+  "return_rate_pct": 3.0,
+  "revenue_per_channel": {
+    "Toko Offline": {
+      "order": 59,
+      "revenue": 8465000
+    },
+    "Shopee": {
+      "order": 126,
+      "revenue": 16755500
+    },
+    "Tokopedia": {
+      "order": 90,
+      "revenue": 14375500
+    },
+    "TikTok Shop": {
+      "order": 101,
+      "revenue": 13184000
+    },
+    "Website": {
+      "order": 27,
+      "revenue": 4471500
+    },
+    "WhatsApp": {
+      "order": 57,
+      "revenue": 7287500
+    }
+  },
+  "aov_per_channel": {
+    "Toko Offline": 143475,
+    "Shopee": 132980,
+    "Tokopedia": 159728,
+    "TikTok Shop": 130535,
+    "Website": 165611,
+    "WhatsApp": 127851
+  },
+  "tren_bulanan": {
+    "2026-01": {
+      "order": 76,
+      "revenue": 10725000
+    },
+    "2026-02": {
+      "order": 66,
+      "revenue": 10813000
+    },
+    "2026-03": {
+      "order": 78,
+      "revenue": 11008000
+    },
+    "2026-04": {
+      "order": 75,
+      "revenue": 9667500
+    },
+    "2026-05": {
+      "order": 75,
+      "revenue": 11366000
+    },
+    "2026-06": {
+      "order": 90,
+      "revenue": 10959500
+    }
+  },
+  "top_produk": [
+    [
+      "Hoodie Polos",
+      10109000
+    ],
+    [
+      "Tas Selempang Kulit",
+      8885000
+    ],
+    [
+      "Powerbank 10000mAh",
+      8613000
+    ],
+    [
+      "Earbuds TWS",
+      8234000
+    ],
+    [
+      "Serum Vitamin C 20ml",
+      4923500
+    ]
+  ],
+  "top_kategori": [
+    [
+      "Fashion",
+      22397000
+    ],
+    [
+      "Elektronik",
+      21632500
+    ],
+    [
+      "Kecantikan",
+      9766000
+    ],
+    [
+      "Minuman",
+      4832000
+    ],
+    [
+      "Makanan",
+      3052000
+    ]
+  ],
+  "top_kota": [
+    [
+      "Bandung",
+      11425500
+    ],
+    [
+      "Cirebon",
+      10997500
+    ],
+    [
+      "Jakarta",
+      10865500
+    ],
+    [
+      "Surabaya",
+      7970000
+    ],
+    [
+      "Bekasi",
+      6932000
+    ]
+  ],
+  "return_rate_per_kategori": {
+    "Makanan": 2.3,
+    "Elektronik": 1.2,
+    "Rumah Tangga": 5.0,
+    "Fashion": 1.0,
+    "Kecantikan": 8.6,
+    "Minuman": 1.1
+  },
+  "cleaning_log": {
+    "raw": 600,
+    "duplikat_dibuang": 95,
+    "qty_tidak_valid_dibuang": 1,
+    "tanpa_produk_dibuang": 2,
+    "kota_kosong_diisi": 3
+  }
+}
