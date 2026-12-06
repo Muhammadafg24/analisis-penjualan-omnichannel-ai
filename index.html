@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laporan Analisis Penjualan Omnichannel Jan–Jun 2026</title>
+<meta name="description" content="Laporan analisis penjualan omnichannel Jan–Jun 2026: revenue Rp64.539.000 dari 460 order selesai di 6 channel. Proyek konsep berdasarkan brief Portolabs, data contoh.">
+<meta property="og:title" content="Laporan Analisis Penjualan Omnichannel Jan–Jun 2026">
+<meta property="og:description" content="Revenue, tren bulanan, top produk, dan rekomendasi bisnis dari dataset contoh 502 order bersih di 6 channel.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Report",
+ "name":"Laporan Analisis Penjualan Omnichannel Jan–Jun 2026",
+ "description":"Analisis dataset contoh penjualan omnichannel 6 channel, Jan–Jun 2026. Proyek konsep, bukan data klien asli."}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f4f6f8;color:#1c2733;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:24px 16px 48px}
+.badge{display:inline-block;background:#fff3cd;color:#7a5b00;border:1px solid #e6c87a;padding:4px 12px;border-radius:999px;font-size:13px;font-weight:600;margin-bottom:12px}
+h1{font-size:28px;line-height:1.25;margin-bottom:6px}
+.sub{color:#5b6b7a;margin-bottom:20px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:20px 0}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:16px}
+.card .label{font-size:13px;color:#5b6b7a;text-transform:uppercase;letter-spacing:.04em}
+.card .value{font-size:26px;font-weight:800;margin-top:4px}
+.card .note{font-size:13px;color:#5b6b7a}
+h2{font-size:20px;margin:32px 0 12px}
+h3{font-size:16px;margin:20px 0 8px}
+section{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin-bottom:16px}
+.bar-row{display:grid;grid-template-columns:130px 1fr 130px;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid #eef2f5}
+.bar-row:last-child{border-bottom:none}
+.bar-label{font-size:14px}
+.bar-track{background:#eef2f5;border-radius:999px;height:14px;overflow:hidden}
+.bar-fill{background:#2563eb;height:100%;border-radius:999px}
+.bar-value{font-weight:700;text-align:right;font-size:14px}
+.bar-sub{grid-column:1/4;font-size:12px;color:#5b6b7a;margin-top:-4px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid #eef2f5;text-align:left}
+th{color:#5b6b7a;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+td.num{text-align:right;font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}.bar-row{grid-template-columns:100px 1fr 100px}h1{font-size:23px}}
+ol,ul{padding-left:20px}
+li{margin-bottom:10px}
+.clean{font-size:14px}
+.clean li{margin-bottom:4px}
+footer{margin-top:32px;font-size:13px;color:#5b6b7a;border-top:1px solid #e2e8f0;padding-top:16px}
+footer a{color:#2563eb}
+</style>
+</head>
+<body>
+<div class="wrap">
+<span class="badge">Proyek konsep &middot; Data contoh, bukan data klien asli</span>
+<h1>Laporan Analisis Penjualan Omnichannel</h1>
+<p class="sub">Periode Januari &ndash; Juni 2026 &middot; 6 channel: Toko Offline, Shopee,
+Tokopedia, TikTok Shop, Website, WhatsApp &middot; Dataset contoh buatan sendiri
+berdasarkan brief Portolabs &ldquo;Analisis Data Penjualan Omnichannel dengan AI&rdquo;
+oleh Altrabyte.</p>
+
+<div class="kpi">
+  <div class="card"><div class="label">Total Revenue Bersih</div><div class="value">Rp64.539.000</div><div class="note">dari order berstatus Selesai</div></div>
+  <div class="card"><div class="label">Order Selesai</div><div class="value">460</div><div class="note">dari 502 baris bersih</div></div>
+  <div class="card"><div class="label">Rata-rata Nilai Order</div><div class="value">Rp140.302</div><div class="note">revenue &divide; order selesai</div></div>
+  <div class="card"><div class="label">Cancel Rate</div><div class="value">5.4%</div><div class="note">27 order dibatalkan</div></div>
+  <div class="card"><div class="label">Return Rate</div><div class="value">3.0%</div><div class="note">15 order diretur</div></div>
+</div>
+
+<section>
+<h2>Data Cleaning: 600 baris mentah &rarr; 502 baris bersih</h2>
+<ul class="clean">
+  <li><b>95 duplikat order_id dibuang</b> (disimpan baris pertama).</li>
+  <li><b>1 baris qty negatif dibuang</b> (data tidak valid).</li>
+  <li><b>2 baris tanpa produk dibuang.</b></li>
+  <li><b>3 baris kota kosong diisi &ldquo;Tidak diketahui&rdquo;</b> (baris tetap dipakai).</li>
+  <li>Channel dinormalisasi ke 6 nama baku (mis. &ldquo;shopee&rdquo;, &ldquo;SHOPEE&rdquo;, &ldquo;WA&rdquo; &rarr; nama baku).</li>
+  <li>Tanggal diseragamkan ke ISO YYYY-MM-DD; harga teks &ldquo;Rp 25.000&rdquo; diubah jadi angka.</li>
+  <li>Order Dibatalkan/Retur tetap ada di dataset bersih, tapi tidak dihitung ke revenue.</li>
+</ul>
+<p style="font-size:14px;color:#5b6b7a;margin-top:12px">Script cleaning: <code>clean_data.py</code> (Python stdlib) &middot;
+Dataset mentah: <code>data/penjualan_raw.csv</code> &middot; Dataset bersih:
+<code>data/penjualan_bersih.csv</code></p>
+</section>
+
+<section>
+<h2>Revenue per Channel</h2>
+<div class="bar-row"><span class="bar-label">Shopee</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">Rp16.755.500</span><span class="bar-sub">126 order · AOV Rp132.980</span></div>
+<div class="bar-row"><span class="bar-label">Tokopedia</span><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><span class="bar-value">Rp14.375.500</span><span class="bar-sub">90 order · AOV Rp159.728</span></div>
+<div class="bar-row"><span class="bar-label">TikTok Shop</span><div class="bar-track"><div class="bar-fill" style="width:79%"></div></div><span class="bar-value">Rp13.184.000</span><span class="bar-sub">101 order · AOV Rp130.535</span></div>
+<div class="bar-row"><span class="bar-label">Toko Offline</span><div class="bar-track"><div class="bar-fill" style="width:51%"></div></div><span class="bar-value">Rp8.465.000</span><span class="bar-sub">59 order · AOV Rp143.475</span></div>
+<div class="bar-row"><span class="bar-label">WhatsApp</span><div class="bar-track"><div class="bar-fill" style="width:43%"></div></div><span class="bar-value">Rp7.287.500</span><span class="bar-sub">57 order · AOV Rp127.851</span></div>
+<div class="bar-row"><span class="bar-label">Website</span><div class="bar-track"><div class="bar-fill" style="width:27%"></div></div><span class="bar-value">Rp4.471.500</span><span class="bar-sub">27 order · AOV Rp165.611</span></div>
+</section>
+
+<section>
+<h2>Tren Bulanan (Revenue)</h2>
+<div class="bar-row"><span class="bar-label">Jan 2026</span><div class="bar-track"><div class="bar-fill" style="width:94%"></div></div><span class="bar-value">Rp10.725.000</span><span class="bar-sub">76 order</span></div>
+<div class="bar-row"><span class="bar-label">Feb 2026</span><div class="bar-track"><div class="bar-fill" style="width:95%"></div></div><span class="bar-value">Rp10.813.000</span><span class="bar-sub">66 order</span></div>
+<div class="bar-row"><span class="bar-label">Mar 2026</span><div class="bar-track"><div class="bar-fill" style="width:97%"></div></div><span class="bar-value">Rp11.008.000</span><span class="bar-sub">78 order</span></div>
+<div class="bar-row"><span class="bar-label">Apr 2026</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div><span class="bar-value">Rp9.667.500</span><span class="bar-sub">75 order</span></div>
+<div class="bar-row"><span class="bar-label">Mei 2026</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-value">Rp11.366.000</span><span class="bar-sub">75 order</span></div>
+<div class="bar-row"><span class="bar-label">Jun 2026</span><div class="bar-track"><div class="bar-fill" style="width:96%"></div></div><span class="bar-value">Rp10.959.500</span><span class="bar-sub">90 order</span></div>
+</section>
+
+<div class="grid2">
+<section>
+<h2>Top 5 Produk</h2>
+<table><tr><th>#</th><th>Produk</th><th style="text-align:right">Revenue</th></tr>
+<tr><td>1</td><td>Hoodie Polos</td><td class="num">Rp10.109.000</td></tr>
+<tr><td>2</td><td>Tas Selempang Kulit</td><td class="num">Rp8.885.000</td></tr>
+<tr><td>3</td><td>Powerbank 10000mAh</td><td class="num">Rp8.613.000</td></tr>
+<tr><td>4</td><td>Earbuds TWS</td><td class="num">Rp8.234.000</td></tr>
+<tr><td>5</td><td>Serum Vitamin C 20ml</td><td class="num">Rp4.923.500</td></tr>
+</table>
+</section>
+<section>
+<h2>Top 5 Kategori</h2>
+<table><tr><th>#</th><th>Kategori</th><th style="text-align:right">Revenue</th></tr>
+<tr><td>1</td><td>Fashion</td><td class="num">Rp22.397.000</td></tr>
+<tr><td>2</td><td>Elektronik</td><td class="num">Rp21.632.500</td></tr>
+<tr><td>3</td><td>Kecantikan</td><td class="num">Rp9.766.000</td></tr>
+<tr><td>4</td><td>Minuman</td><td class="num">Rp4.832.000</td></tr>
+<tr><td>5</td><td>Makanan</td><td class="num">Rp3.052.000</td></tr>
+</table>
+</section>
+</div>
+
+<section>
+<h2>Top 5 Kota</h2>
+<table><tr><th>#</th><th>Kota</th><th style="text-align:right">Revenue</th></tr>
+<tr><td>1</td><td>Bandung</td><td class="num">Rp11.425.500</td></tr>
+<tr><td>2</td><td>Cirebon</td><td class="num">Rp10.997.500</td></tr>
+<tr><td>3</td><td>Jakarta</td><td class="num">Rp10.865.500</td></tr>
+<tr><td>4</td><td>Surabaya</td><td class="num">Rp7.970.000</td></tr>
+<tr><td>5</td><td>Bekasi</td><td class="num">Rp6.932.000</td></tr>
+</table>
+</section>
+
+<section>
+<h2>5 Insight Utama</h2>
+<ol>
+<li><b>Shopee penyumbang revenue terbesar</b> — Rp16.76 jt (26.0% dari total) dari 126 order, tapi AOV-nya cuma Rp132.980, di bawah rata-rata Rp140.302. Volume tinggi, nilai per order rendah.</li>
+<li><b>Website AOV-nya paling tinggi: Rp165.611</b>, padahal ordernya paling sedikit (27 order). Pembeli website belanja paling besar per transaksi — channel ini paling potensial buat dinaikin volumenya.</li>
+<li><b>April 2026 bulan terlemah.</b> Revenue turun 12.2% dari Maret (Rp11.01 jt jadi Rp9.67 jt), padahal jumlah order hampir sama (78 jadi 75). Yang turun nilai per ordernya, bukan jumlah pembelinya.</li>
+<li><b>Fashion + Elektronik menopang 68.2% revenue</b> (Rp22.40 jt + Rp21.63 jt). Dua kategori ini penopang utama; Makanan dan Minuman gabungan cuma sekitar 12% dari total.</li>
+<li><b>Return rate Kecantikan 8.6% — hampir 3x rata-rata (3.0%).</b> Kategori ini paling sering diretur. Perlu dicek deskripsinya: shade/warna, ekspektasi hasil, atau kemasan.</li>
+</ol>
+</section>
+
+<section>
+<h2>3 Rekomendasi Bisnis</h2>
+<ol>
+<li><b>Naikkan AOV Shopee &amp; TikTok Shop dengan bundling.</b> Dua channel ini volumenya besar tapi AOV-nya paling rendah (Rp132.980 dan Rp130.535). Paket bundling bisa ngejar AOV Tokopedia Rp159.728.</li>
+<li><b>Perkuat channel Website.</b> AOV tertinggi (Rp165.611) tapi baru 27 order (5.9% dari total). Promo khusus website atau gratis ongkir bisa naikin volume tanpa nurunin nilai order.</li>
+<li><b>Audit kategori Kecantikan.</b> Return rate 8.6% — cek foto produk, deskripsi shade, dan QC kemasan sebelum kirim. Target: turun ke bawah 4%.</li>
+</ol>
+</section>
+
+<footer>
+<p><b>Proyek konsep</b> — Laporan ini dibuat dari <b>dataset contoh buatan sendiri</b>
+berdasarkan brief Portolabs
+<a href="https://portolabs.id/app/brief/analisis-data-penjualan-omnichannel-dengan-ai">Analisis Data Penjualan Omnichannel dengan AI</a>
+oleh Altrabyte. Bukan data klien asli dan bukan hasil penjualan nyata.
+Nama produk, harga, kota, dan angka di sini adalah data contoh untuk
+keperluan portofolio. Dibangun oleh Muhammad Aditiya Fieri Gunawan.</p>
+</footer>
+</div>
+</body>
+</html>
