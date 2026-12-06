@@ -1,0 +1,503 @@
+order_id,tanggal,channel,produk,kategori,qty,harga_satuan,total,kota,status,metode_bayar
+ORD-2026-0324,2026-03-24,WhatsApp,Kue Kering Nastar 250g,Makanan,1,45500,45500,Indramayu,Selesai,E-Wallet
+ORD-2026-0313,2026-06-06,Shopee,Charger 25W,Elektronik,1,96000,96000,Surabaya,Selesai,COD
+ORD-2026-0409,2026-01-10,Shopee,Charger 25W,Elektronik,3,103000,309000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0408,2026-06-17,Tokopedia,Charger 25W,Elektronik,2,90000,180000,Bandung,Selesai,QRIS
+ORD-2026-0264,2026-04-15,Shopee,Earbuds TWS,Elektronik,1,156500,156500,Surabaya,Selesai,Transfer Bank
+ORD-2026-0248,2026-05-03,Shopee,Basreng Pedas Daun Jeruk,Makanan,2,12500,25000,Surabaya,Selesai,QRIS
+ORD-2026-0290,2026-04-10,Shopee,Basreng Pedas Daun Jeruk,Makanan,1,11000,11000,Bandung,Selesai,Transfer Bank
+ORD-2026-0416,2026-06-02,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,5,22000,110000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0190,2026-01-11,Shopee,Kaos Polos Katun,Fashion,1,54000,54000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0222,2026-02-06,Shopee,Sunscreen SPF 50,Kecantikan,2,65000,130000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0325,2026-02-04,WhatsApp,Keripik Singkong Balado,Makanan,3,16500,49500,Indramayu,Selesai,Transfer Bank
+ORD-2026-0418,2026-06-15,Shopee,Hoodie Polos,Fashion,1,133000,133000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0159,2026-01-20,Tokopedia,Kue Kering Nastar 250g,Makanan,1,45000,45000,Indramayu,Selesai,COD
+ORD-2026-0438,2026-02-12,WhatsApp,Kaos Polos Katun,Fashion,4,54000,216000,Bandung,Selesai,Transfer Bank
+ORD-2026-0369,2026-04-29,Toko Offline,Keripik Singkong Balado,Makanan,3,14000,42000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0310,2026-02-17,TikTok Shop,Kue Kering Nastar 250g,Makanan,1,41000,41000,Semarang,Selesai,QRIS
+ORD-2026-0293,2026-05-27,Tokopedia,Hoodie Polos,Fashion,2,120500,241000,Bandung,Selesai,Transfer Bank
+ORD-2026-0122,2026-06-10,TikTok Shop,Keripik Singkong Balado,Makanan,1,15000,15000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0346,2026-04-19,TikTok Shop,Earbuds TWS,Elektronik,1,150000,150000,Semarang,Selesai,Transfer Bank
+ORD-2026-0335,2026-02-24,Tokopedia,Kopi Gula Aren 1L,Minuman,1,23500,23500,Semarang,Selesai,COD
+ORD-2026-0299,2026-06-24,TikTok Shop,Kue Kering Nastar 250g,Makanan,1,47000,47000,Indramayu,Selesai,COD
+ORD-2026-0230,2026-04-28,WhatsApp,Kue Kering Nastar 250g,Makanan,1,43500,43500,Bekasi,Selesai,QRIS
+ORD-2026-0208,2026-03-30,WhatsApp,Hoodie Polos,Fashion,2,123500,247000,Jakarta,Selesai,E-Wallet
+ORD-2026-0329,2026-04-28,TikTok Shop,Matcha Latte 500ml,Minuman,2,34000,68000,Bekasi,Selesai,E-Wallet
+ORD-2026-0393,2026-02-13,WhatsApp,Lip Tint,Kecantikan,1,41000,41000,Indramayu,Retur,Transfer Bank
+ORD-2026-0076,2026-06-16,Shopee,Lampu LED 10W,Rumah Tangga,3,35500,106500,Surabaya,Selesai,COD
+ORD-2026-0242,2026-05-10,Tokopedia,Basreng Pedas Daun Jeruk,Makanan,1,11000,11000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0134,2026-05-25,Shopee,Basreng Pedas Daun Jeruk,Makanan,3,12000,36000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0218,2026-04-28,WhatsApp,Lampu LED 10W,Rumah Tangga,1,34000,34000,Jakarta,Selesai,E-Wallet
+ORD-2026-0048,2026-06-05,WhatsApp,Earbuds TWS,Elektronik,1,161000,161000,Jakarta,Selesai,QRIS
+ORD-2026-0492,2026-05-30,Toko Offline,Matcha Latte 500ml,Minuman,3,31000,93000,Yogyakarta,Selesai,COD
+ORD-2026-0389,2026-06-12,WhatsApp,Kue Kering Nastar 250g,Makanan,1,47000,47000,Semarang,Dibatalkan,QRIS
+ORD-2026-0348,2026-03-21,TikTok Shop,Matcha Latte 500ml,Minuman,2,34000,68000,Jakarta,Selesai,QRIS
+ORD-2026-0221,2026-06-09,TikTok Shop,Tas Selempang Kulit,Fashion,1,207000,207000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0258,2026-03-30,Shopee,Powerbank 10000mAh,Elektronik,1,192500,192500,Bekasi,Selesai,COD
+ORD-2026-0449,2026-04-23,WhatsApp,Sunscreen SPF 50,Kecantikan,1,68000,68000,Bandung,Selesai,Transfer Bank
+ORD-2026-0315,2026-05-11,Shopee,Basreng Pedas Daun Jeruk,Makanan,2,12000,24000,Surabaya,Selesai,QRIS
+ORD-2026-0384,2026-04-06,TikTok Shop,Matcha Latte 500ml,Minuman,2,32500,65000,Bandung,Selesai,E-Wallet
+ORD-2026-0193,2026-03-10,Website,Lampu LED 10W,Rumah Tangga,2,32000,64000,Semarang,Selesai,QRIS
+ORD-2026-0108,2026-01-12,Shopee,Earbuds TWS,Elektronik,2,161500,323000,Surabaya,Retur,COD
+ORD-2026-0347,2026-02-22,WhatsApp,Lampu LED 10W,Rumah Tangga,1,34000,34000,Yogyakarta,Selesai,QRIS
+ORD-2026-0501,2026-02-13,Toko Offline,Earbuds TWS,Elektronik,1,140500,140500,Bekasi,Selesai,E-Wallet
+ORD-2026-0016,2026-06-10,Shopee,Keripik Singkong Balado,Makanan,2,15500,31000,Jakarta,Selesai,QRIS
+ORD-2026-0358,2026-06-09,Shopee,Serum Vitamin C 20ml,Kecantikan,1,97500,97500,Indramayu,Selesai,COD
+ORD-2026-0336,2026-04-19,TikTok Shop,Keripik Singkong Balado,Makanan,2,14000,28000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0054,2026-03-14,Tokopedia,Matcha Latte 500ml,Minuman,2,31000,62000,Cirebon,Selesai,COD
+ORD-2026-0157,2026-03-25,Shopee,Kopi Gula Aren 1L,Minuman,4,25000,100000,Semarang,Selesai,QRIS
+ORD-2026-0379,2026-05-28,Website,Hoodie Polos,Fashion,3,125500,376500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0013,2026-06-24,Tokopedia,Kue Kering Nastar 250g,Makanan,1,44000,44000,Indramayu,Selesai,E-Wallet
+ORD-2026-0343,2026-05-16,WhatsApp,Matcha Latte 500ml,Minuman,1,31000,31000,Bandung,Selesai,E-Wallet
+ORD-2026-0403,2026-01-31,WhatsApp,Basreng Pedas Daun Jeruk,Makanan,1,13000,13000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0086,2026-04-23,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,5,21000,105000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0117,2026-01-19,Tokopedia,Kue Kering Nastar 250g,Makanan,1,46000,46000,Semarang,Selesai,Transfer Bank
+ORD-2026-0136,2026-02-03,Toko Offline,Kopi Gula Aren 1L,Minuman,3,23500,70500,Bandung,Selesai,Transfer Bank
+ORD-2026-0113,2026-02-28,TikTok Shop,Serum Vitamin C 20ml,Kecantikan,1,82000,82000,Semarang,Selesai,QRIS
+ORD-2026-0417,2026-06-26,Toko Offline,Tas Selempang Kulit,Fashion,1,172000,172000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0100,2026-06-18,Website,Kopi Gula Aren 1L,Minuman,2,23000,46000,Yogyakarta,Selesai,QRIS
+ORD-2026-0301,2026-01-19,Tokopedia,Charger 25W,Elektronik,2,100500,201000,Yogyakarta,Dibatalkan,E-Wallet
+ORD-2026-0380,2026-06-28,Shopee,Lip Tint,Kecantikan,2,47000,94000,Bandung,Selesai,Transfer Bank
+ORD-2026-0312,2026-04-04,Shopee,Kue Kering Nastar 250g,Makanan,2,43000,86000,Cirebon,Selesai,QRIS
+ORD-2026-0162,2026-06-10,Shopee,Lip Tint,Kecantikan,1,44500,44500,Semarang,Selesai,QRIS
+ORD-2026-0305,2026-04-25,Shopee,Hoodie Polos,Fashion,2,133500,267000,Semarang,Selesai,E-Wallet
+ORD-2026-0004,2026-02-09,Shopee,Tas Selempang Kulit,Fashion,3,174000,522000,Bandung,Selesai,Transfer Bank
+ORD-2026-0424,2026-06-24,Toko Offline,Lip Tint,Kecantikan,1,45000,45000,Bandung,Dibatalkan,QRIS
+ORD-2026-0085,2026-06-28,WhatsApp,Serum Vitamin C 20ml,Kecantikan,2,93500,187000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0207,2026-04-21,Tokopedia,Basreng Pedas Daun Jeruk,Makanan,3,13000,39000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0500,2026-04-26,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,2,23000,46000,Jakarta,Selesai,E-Wallet
+ORD-2026-0228,2026-02-18,Toko Offline,Keripik Singkong Balado,Makanan,1,14000,14000,Semarang,Selesai,COD
+ORD-2026-0181,2026-03-15,WhatsApp,Teh Melati Premium,Minuman,2,19000,38000,Bekasi,Selesai,QRIS
+ORD-2026-0482,2026-05-15,Shopee,Lip Tint,Kecantikan,1,41000,41000,Yogyakarta,Selesai,QRIS
+ORD-2026-0209,2026-02-02,TikTok Shop,Tas Selempang Kulit,Fashion,2,173500,347000,Semarang,Selesai,QRIS
+ORD-2026-0219,2026-03-15,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,3,21500,64500,Cirebon,Selesai,COD
+ORD-2026-0041,2026-04-04,WhatsApp,Serum Vitamin C 20ml,Kecantikan,3,95500,286500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0396,2026-01-13,Shopee,Keripik Singkong Balado,Makanan,2,15000,30000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0288,2026-04-26,Tokopedia,Tas Selempang Kulit,Fashion,1,205500,205500,Surabaya,Selesai,COD
+ORD-2026-0205,2026-05-15,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,1,22500,22500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0445,2026-03-02,Toko Offline,Lip Tint,Kecantikan,2,48500,97000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0271,2026-03-23,WhatsApp,Sabun Cuci Piring 800ml,Rumah Tangga,1,21500,21500,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0326,2026-03-05,Shopee,Basreng Pedas Daun Jeruk,Makanan,1,11500,11500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0281,2026-01-24,Shopee,Teh Melati Premium,Minuman,1,18000,18000,Semarang,Selesai,Transfer Bank
+ORD-2026-0089,2026-03-18,Website,Powerbank 10000mAh,Elektronik,5,172000,860000,Semarang,Selesai,COD
+ORD-2026-0088,2026-01-31,Tokopedia,Hoodie Polos,Fashion,1,131500,131500,Semarang,Selesai,QRIS
+ORD-2026-0155,2026-05-09,Tokopedia,Hoodie Polos,Fashion,2,125000,250000,Surabaya,Selesai,QRIS
+ORD-2026-0075,2026-01-28,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,1,23500,23500,Surabaya,Selesai,Transfer Bank
+ORD-2026-0109,2026-05-07,WhatsApp,Basreng Pedas Daun Jeruk,Makanan,1,13000,13000,Bandung,Selesai,E-Wallet
+ORD-2026-0280,2026-04-28,Tokopedia,Charger 25W,Elektronik,5,93500,467500,Semarang,Selesai,COD
+ORD-2026-0072,2026-03-21,Tokopedia,Kopi Gula Aren 1L,Minuman,4,24500,98000,Indramayu,Selesai,QRIS
+ORD-2026-0206,2026-06-24,Tokopedia,Powerbank 10000mAh,Elektronik,1,191000,191000,Yogyakarta,Selesai,COD
+ORD-2026-0428,2026-02-26,Shopee,Matcha Latte 500ml,Minuman,2,31000,62000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0480,2026-05-30,Website,Kue Kering Nastar 250g,Makanan,1,44500,44500,Indramayu,Selesai,E-Wallet
+ORD-2026-0126,2026-01-24,TikTok Shop,Sunscreen SPF 50,Kecantikan,1,65500,65500,Surabaya,Selesai,COD
+ORD-2026-0083,2026-02-25,TikTok Shop,Kaos Polos Katun,Fashion,1,56000,56000,Bekasi,Selesai,E-Wallet
+ORD-2026-0448,2026-01-30,Toko Offline,Earbuds TWS,Elektronik,3,135500,406500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0399,2026-02-17,Tokopedia,Sunscreen SPF 50,Kecantikan,1,64500,64500,Bandung,Selesai,Transfer Bank
+ORD-2026-0105,2026-03-12,TikTok Shop,Matcha Latte 500ml,Minuman,3,31000,93000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0034,2026-04-28,TikTok Shop,Kopi Gula Aren 1L,Minuman,2,23000,46000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0259,2026-03-03,Shopee,Kopi Gula Aren 1L,Minuman,1,22500,22500,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0214,2026-03-22,Website,Basreng Pedas Daun Jeruk,Makanan,1,13000,13000,Bandung,Selesai,COD
+ORD-2026-0186,2026-05-10,Tokopedia,Lampu LED 10W,Rumah Tangga,1,35000,35000,Semarang,Retur,Transfer Bank
+ORD-2026-0061,2026-04-23,Toko Offline,Tas Selempang Kulit,Fashion,1,180500,180500,Bandung,Selesai,Transfer Bank
+ORD-2026-0311,2026-01-02,TikTok Shop,Charger 25W,Elektronik,1,104000,104000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0044,2026-03-10,Shopee,Hoodie Polos,Fashion,2,126000,252000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0285,2026-01-20,Shopee,Charger 25W,Elektronik,2,100500,201000,Cirebon,Selesai,QRIS
+ORD-2026-0019,2026-02-02,TikTok Shop,Basreng Pedas Daun Jeruk,Makanan,4,11000,44000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0460,2026-05-11,Tokopedia,Serum Vitamin C 20ml,Kecantikan,2,88000,176000,Bandung,Selesai,E-Wallet
+ORD-2026-0101,2026-01-14,Shopee,Powerbank 10000mAh,Elektronik,2,194500,389000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0038,2026-05-06,Shopee,Lampu LED 10W,Rumah Tangga,4,32000,128000,Semarang,Selesai,Transfer Bank
+ORD-2026-0296,2026-03-26,Tokopedia,Charger 25W,Elektronik,1,105500,105500,Semarang,Selesai,Transfer Bank
+ORD-2026-0239,2026-05-17,TikTok Shop,Hoodie Polos,Fashion,3,117000,351000,Indramayu,Selesai,E-Wallet
+ORD-2026-0484,2026-05-02,WhatsApp,Lampu LED 10W,Rumah Tangga,3,38500,115500,Jakarta,Selesai,QRIS
+ORD-2026-0430,2026-05-09,Toko Offline,Kaos Polos Katun,Fashion,2,55500,111000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0074,2026-03-30,Tokopedia,Teh Melati Premium,Minuman,2,16500,33000,Semarang,Selesai,QRIS
+ORD-2026-0220,2026-01-12,Shopee,Sunscreen SPF 50,Kecantikan,2,61000,122000,Yogyakarta,Selesai,QRIS
+ORD-2026-0202,2026-06-20,Shopee,Lip Tint,Kecantikan,1,45500,45500,Cirebon,Selesai,COD
+ORD-2026-0397,2026-02-21,Toko Offline,Sabun Cuci Piring 800ml,Rumah Tangga,1,22500,22500,Indramayu,Selesai,Transfer Bank
+ORD-2026-0355,2026-02-27,Shopee,Earbuds TWS,Elektronik,1,155500,155500,Bandung,Selesai,QRIS
+ORD-2026-0211,2026-01-12,WhatsApp,Matcha Latte 500ml,Minuman,3,30500,91500,Jakarta,Selesai,QRIS
+ORD-2026-0224,2026-06-01,Shopee,Serum Vitamin C 20ml,Kecantikan,3,89500,268500,Bekasi,Selesai,E-Wallet
+ORD-2026-0309,2026-05-13,Shopee,Hoodie Polos,Fashion,1,130500,130500,Indramayu,Selesai,QRIS
+ORD-2026-0413,2026-05-12,TikTok Shop,Teh Melati Premium,Minuman,1,19000,19000,Surabaya,Selesai,QRIS
+ORD-2026-0452,2026-02-16,Tokopedia,Powerbank 10000mAh,Elektronik,3,183000,549000,Cirebon,Selesai,COD
+ORD-2026-0204,2026-04-30,Website,Sunscreen SPF 50,Kecantikan,2,66500,133000,Jakarta,Selesai,E-Wallet
+ORD-2026-0493,2026-03-14,TikTok Shop,Matcha Latte 500ml,Minuman,1,31500,31500,Semarang,Selesai,QRIS
+ORD-2026-0421,2026-06-09,Shopee,Lampu LED 10W,Rumah Tangga,1,35000,35000,Semarang,Selesai,QRIS
+ORD-2026-0039,2026-02-03,TikTok Shop,Lip Tint,Kecantikan,1,47000,47000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0414,2026-02-14,Shopee,Kopi Gula Aren 1L,Minuman,3,26500,79500,Bandung,Selesai,E-Wallet
+ORD-2026-0350,2026-02-11,Tokopedia,Kopi Gula Aren 1L,Minuman,1,25000,25000,Cirebon,Selesai,QRIS
+ORD-2026-0303,2026-03-05,TikTok Shop,Keripik Singkong Balado,Makanan,1,15500,15500,Jakarta,Retur,COD
+ORD-2026-0014,2026-06-24,TikTok Shop,Kopi Gula Aren 1L,Minuman,2,25000,50000,Bandung,Selesai,Transfer Bank
+ORD-2026-0144,2026-04-21,Toko Offline,Matcha Latte 500ml,Minuman,2,34000,68000,Yogyakarta,Selesai,QRIS
+ORD-2026-0003,2026-02-26,Tokopedia,Earbuds TWS,Elektronik,1,160000,160000,Bekasi,Selesai,QRIS
+ORD-2026-0059,2026-06-06,Website,Powerbank 10000mAh,Elektronik,3,176500,529500,Indramayu,Selesai,Transfer Bank
+ORD-2026-0435,2026-05-16,Shopee,Lip Tint,Kecantikan,2,46000,92000,Bandung,Selesai,Transfer Bank
+ORD-2026-0481,2026-06-10,Tokopedia,Teh Melati Premium,Minuman,2,18000,36000,Yogyakarta,Selesai,COD
+ORD-2026-0450,2026-04-27,Shopee,Charger 25W,Elektronik,1,106000,106000,Bekasi,Selesai,COD
+ORD-2026-0090,2026-06-10,Shopee,Kaos Polos Katun,Fashion,2,51000,102000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0391,2026-02-12,WhatsApp,Earbuds TWS,Elektronik,2,145500,291000,Yogyakarta,Selesai,QRIS
+ORD-2026-0015,2026-02-10,Tokopedia,Earbuds TWS,Elektronik,4,160000,640000,Bandung,Selesai,Transfer Bank
+ORD-2026-0265,2026-04-29,WhatsApp,Basreng Pedas Daun Jeruk,Makanan,2,13000,26000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0412,2026-02-18,Tokopedia,Matcha Latte 500ml,Minuman,4,31500,126000,Surabaya,Selesai,QRIS
+ORD-2026-0436,2026-01-27,Shopee,Basreng Pedas Daun Jeruk,Makanan,2,11000,22000,Tidak diketahui,Selesai,Transfer Bank
+ORD-2026-0158,2026-03-04,Tokopedia,Keripik Singkong Balado,Makanan,1,13500,13500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0457,2026-03-24,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,5,20000,100000,Bandung,Selesai,QRIS
+ORD-2026-0386,2026-02-27,TikTok Shop,Sunscreen SPF 50,Kecantikan,3,63500,190500,Bekasi,Selesai,Transfer Bank
+ORD-2026-0045,2026-03-31,Shopee,Powerbank 10000mAh,Elektronik,3,169000,507000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0124,2026-02-12,Shopee,Tas Selempang Kulit,Fashion,3,188500,565500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0215,2026-05-24,Toko Offline,Lampu LED 10W,Rumah Tangga,1,32500,32500,Surabaya,Selesai,Transfer Bank
+ORD-2026-0020,2026-03-21,Shopee,Kaos Polos Katun,Fashion,2,53500,107000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0441,2026-02-01,Tokopedia,Charger 25W,Elektronik,2,92000,184000,Semarang,Selesai,Transfer Bank
+ORD-2026-0304,2026-03-26,WhatsApp,Charger 25W,Elektronik,1,89500,89500,Bandung,Selesai,QRIS
+ORD-2026-0172,2026-02-19,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,1,20000,20000,Cirebon,Selesai,COD
+ORD-2026-0024,2026-01-14,TikTok Shop,Powerbank 10000mAh,Elektronik,5,164500,822500,Surabaya,Selesai,E-Wallet
+ORD-2026-0365,2026-02-09,Toko Offline,Keripik Singkong Balado,Makanan,1,14500,14500,Jakarta,Selesai,COD
+ORD-2026-0257,2026-01-06,WhatsApp,Kopi Gula Aren 1L,Minuman,2,26000,52000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0060,2026-04-26,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,1,22500,22500,Bekasi,Selesai,QRIS
+ORD-2026-0065,2026-05-05,Shopee,Hoodie Polos,Fashion,1,117000,117000,Bandung,Selesai,QRIS
+ORD-2026-0150,2026-01-24,TikTok Shop,Kopi Gula Aren 1L,Minuman,1,24500,24500,Bandung,Selesai,COD
+ORD-2026-0502,2026-06-23,TikTok Shop,Basreng Pedas Daun Jeruk,Makanan,3,12000,36000,Bandung,Selesai,QRIS
+ORD-2026-0068,2026-04-08,Shopee,Lip Tint,Kecantikan,4,44500,178000,Cirebon,Selesai,COD
+ORD-2026-0404,2026-04-19,Toko Offline,Teh Melati Premium,Minuman,2,17000,34000,Cirebon,Selesai,QRIS
+ORD-2026-0497,2026-02-11,Shopee,Basreng Pedas Daun Jeruk,Makanan,2,11500,23000,Jakarta,Selesai,QRIS
+ORD-2026-0461,2026-03-26,Tokopedia,Powerbank 10000mAh,Elektronik,2,178000,356000,Semarang,Selesai,Transfer Bank
+ORD-2026-0426,2026-06-21,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,1,20500,20500,Semarang,Selesai,Transfer Bank
+ORD-2026-0314,2026-06-07,Tokopedia,Serum Vitamin C 20ml,Kecantikan,2,85500,171000,Bandung,Selesai,QRIS
+ORD-2026-0025,2026-02-19,Shopee,Hoodie Polos,Fashion,1,127000,127000,Bandung,Selesai,E-Wallet
+ORD-2026-0262,2026-02-26,Shopee,Lampu LED 10W,Rumah Tangga,1,35500,35500,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0505,2026-01-10,Tokopedia,Kaos Polos Katun,Fashion,2,60500,121000,Surabaya,Selesai,QRIS
+ORD-2026-0147,2026-05-23,Shopee,Sunscreen SPF 50,Kecantikan,3,66000,198000,Cirebon,Selesai,E-Wallet
+ORD-2026-0245,2026-01-02,Shopee,Hoodie Polos,Fashion,1,135500,135500,Indramayu,Selesai,COD
+ORD-2026-0131,2026-01-09,TikTok Shop,Tas Selempang Kulit,Fashion,1,187000,187000,Bandung,Selesai,E-Wallet
+ORD-2026-0390,2026-02-23,Shopee,Tas Selempang Kulit,Fashion,1,180000,180000,Jakarta,Selesai,QRIS
+ORD-2026-0071,2026-02-12,Tokopedia,Sunscreen SPF 50,Kecantikan,5,68000,340000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0177,2026-03-06,Toko Offline,Basreng Pedas Daun Jeruk,Makanan,2,11500,23000,Indramayu,Selesai,QRIS
+ORD-2026-0006,2026-05-28,Shopee,Sunscreen SPF 50,Kecantikan,1,67000,67000,Bekasi,Retur,E-Wallet
+ORD-2026-0217,2026-02-10,Tokopedia,Kaos Polos Katun,Fashion,2,55000,110000,Bandung,Selesai,E-Wallet
+ORD-2026-0229,2026-01-16,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,2,22500,45000,Indramayu,Selesai,QRIS
+ORD-2026-0277,2026-06-18,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,1,22000,22000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0077,2026-03-24,Website,Tas Selempang Kulit,Fashion,3,173500,520500,Cirebon,Selesai,QRIS
+ORD-2026-0002,2026-01-09,Toko Offline,Earbuds TWS,Elektronik,1,149000,149000,Jakarta,Selesai,QRIS
+ORD-2026-0472,2026-06-22,TikTok Shop,Earbuds TWS,Elektronik,3,142500,427500,Cirebon,Selesai,QRIS
+ORD-2026-0295,2026-06-02,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,2,20500,41000,Jakarta,Selesai,E-Wallet
+ORD-2026-0133,2026-01-24,TikTok Shop,Powerbank 10000mAh,Elektronik,2,182500,365000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0458,2026-01-21,Tokopedia,Hoodie Polos,Fashion,3,127500,382500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0465,2026-04-26,Tokopedia,Keripik Singkong Balado,Makanan,2,15000,30000,Indramayu,Selesai,COD
+ORD-2026-0073,2026-01-27,TikTok Shop,Hoodie Polos,Fashion,1,134000,134000,Cirebon,Selesai,QRIS
+ORD-2026-0402,2026-04-12,WhatsApp,Matcha Latte 500ml,Minuman,2,32000,64000,Indramayu,Selesai,COD
+ORD-2026-0115,2026-02-13,Shopee,Kue Kering Nastar 250g,Makanan,2,44000,88000,Semarang,Selesai,QRIS
+ORD-2026-0116,2026-04-29,TikTok Shop,Hoodie Polos,Fashion,2,133500,267000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0375,2026-06-14,WhatsApp,Kaos Polos Katun,Fashion,2,56500,113000,Cirebon,Selesai,E-Wallet
+ORD-2026-0439,2026-05-31,Tokopedia,Kopi Gula Aren 1L,Minuman,1,26000,26000,Bekasi,Selesai,QRIS
+ORD-2026-0467,2026-01-27,Shopee,Basreng Pedas Daun Jeruk,Makanan,2,13000,26000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0294,2026-04-22,Shopee,Kue Kering Nastar 250g,Makanan,1,47500,47500,Bandung,Dibatalkan,COD
+ORD-2026-0490,2026-01-14,Shopee,Matcha Latte 500ml,Minuman,1,29500,29500,Cirebon,Dibatalkan,QRIS
+ORD-2026-0289,2026-06-08,Shopee,Matcha Latte 500ml,Minuman,1,29500,29500,Bandung,Selesai,COD
+ORD-2026-0468,2026-03-12,Shopee,Hoodie Polos,Fashion,1,123500,123500,Cirebon,Selesai,QRIS
+ORD-2026-0302,2026-05-20,Toko Offline,Earbuds TWS,Elektronik,5,155000,775000,Cirebon,Selesai,E-Wallet
+ORD-2026-0349,2026-06-06,Tokopedia,Powerbank 10000mAh,Elektronik,1,187500,187500,Bekasi,Selesai,COD
+ORD-2026-0263,2026-05-23,Tokopedia,Earbuds TWS,Elektronik,5,162000,810000,Semarang,Selesai,Transfer Bank
+ORD-2026-0328,2026-06-27,WhatsApp,Tas Selempang Kulit,Fashion,1,206000,206000,Bandung,Selesai,COD
+ORD-2026-0261,2026-05-28,Shopee,Hoodie Polos,Fashion,2,133500,267000,Bandung,Selesai,Transfer Bank
+ORD-2026-0440,2026-06-02,WhatsApp,Teh Melati Premium,Minuman,2,18500,37000,Jakarta,Selesai,QRIS
+ORD-2026-0340,2026-03-31,WhatsApp,Charger 25W,Elektronik,1,92000,92000,Bandung,Selesai,QRIS
+ORD-2026-0084,2026-03-17,Shopee,Kaos Polos Katun,Fashion,1,49500,49500,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0495,2026-01-03,Tokopedia,Sunscreen SPF 50,Kecantikan,2,60000,120000,Jakarta,Selesai,QRIS
+ORD-2026-0374,2026-06-15,Shopee,Hoodie Polos,Fashion,1,130500,130500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0091,2026-06-26,Tokopedia,Powerbank 10000mAh,Elektronik,1,169500,169500,Bekasi,Selesai,QRIS
+ORD-2026-0368,2026-03-08,Website,Serum Vitamin C 20ml,Kecantikan,1,97000,97000,Cirebon,Selesai,QRIS
+ORD-2026-0154,2026-02-05,TikTok Shop,Kaos Polos Katun,Fashion,1,51000,51000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0266,2026-03-26,TikTok Shop,Kaos Polos Katun,Fashion,4,59000,236000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0287,2026-01-20,Shopee,Hoodie Polos,Fashion,3,140500,421500,Surabaya,Selesai,Transfer Bank
+ORD-2026-0470,2026-06-09,TikTok Shop,Kaos Polos Katun,Fashion,2,59500,119000,Jakarta,Selesai,E-Wallet
+ORD-2026-0385,2026-06-13,WhatsApp,Earbuds TWS,Elektronik,2,139500,279000,Indramayu,Selesai,E-Wallet
+ORD-2026-0459,2026-06-17,Toko Offline,Sabun Cuci Piring 800ml,Rumah Tangga,1,20000,20000,Yogyakarta,Selesai,COD
+ORD-2026-0103,2026-06-15,Website,Keripik Singkong Balado,Makanan,2,15500,31000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0464,2026-04-11,Shopee,Keripik Singkong Balado,Makanan,3,14000,42000,Bandung,Selesai,Transfer Bank
+ORD-2026-0372,2026-01-11,WhatsApp,Keripik Singkong Balado,Makanan,1,16500,16500,Surabaya,Selesai,QRIS
+ORD-2026-0387,2026-06-29,WhatsApp,Kopi Gula Aren 1L,Minuman,1,27500,27500,Indramayu,Selesai,QRIS
+ORD-2026-0043,2026-02-15,WhatsApp,Kue Kering Nastar 250g,Makanan,1,47000,47000,Bandung,Dibatalkan,E-Wallet
+ORD-2026-0443,2026-03-14,Toko Offline,Keripik Singkong Balado,Makanan,1,14000,14000,Jakarta,Selesai,QRIS
+ORD-2026-0110,2026-05-15,WhatsApp,Keripik Singkong Balado,Makanan,1,14000,14000,Cirebon,Retur,Transfer Bank
+ORD-2026-0485,2026-01-11,TikTok Shop,Hoodie Polos,Fashion,1,139500,139500,Indramayu,Selesai,QRIS
+ORD-2026-0180,2026-04-06,Shopee,Matcha Latte 500ml,Minuman,1,29500,29500,Bekasi,Selesai,Transfer Bank
+ORD-2026-0118,2026-02-20,WhatsApp,Serum Vitamin C 20ml,Kecantikan,3,82000,246000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0173,2026-01-10,TikTok Shop,Lampu LED 10W,Rumah Tangga,3,36000,108000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0148,2026-06-05,WhatsApp,Kopi Gula Aren 1L,Minuman,3,24000,72000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0164,2026-06-07,Tokopedia,Matcha Latte 500ml,Minuman,1,32500,32500,Indramayu,Selesai,Transfer Bank
+ORD-2026-0197,2026-01-09,Toko Offline,Powerbank 10000mAh,Elektronik,1,184000,184000,Bandung,Dibatalkan,Transfer Bank
+ORD-2026-0028,2026-03-09,WhatsApp,Charger 25W,Elektronik,3,94500,283500,Semarang,Selesai,COD
+ORD-2026-0011,2026-02-06,Shopee,Powerbank 10000mAh,Elektronik,1,181000,181000,Bandung,Selesai,E-Wallet
+ORD-2026-0361,2026-05-06,WhatsApp,Earbuds TWS,Elektronik,5,138500,692500,Bandung,Selesai,Transfer Bank
+ORD-2026-0297,2026-05-03,Shopee,Kaos Polos Katun,Fashion,5,60000,300000,Bandung,Selesai,QRIS
+ORD-2026-0192,2026-04-23,WhatsApp,Charger 25W,Elektronik,1,108500,108500,Surabaya,Selesai,E-Wallet
+ORD-2026-0143,2026-03-22,TikTok Shop,Earbuds TWS,Elektronik,1,138500,138500,Indramayu,Selesai,E-Wallet
+ORD-2026-0376,2026-05-03,Tokopedia,Sunscreen SPF 50,Kecantikan,2,70500,141000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0161,2026-04-29,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,3,22000,66000,Indramayu,Selesai,QRIS
+ORD-2026-0146,2026-06-03,Shopee,Serum Vitamin C 20ml,Kecantikan,1,89000,89000,Jakarta,Selesai,E-Wallet
+ORD-2026-0064,2026-01-02,WhatsApp,Sabun Cuci Piring 800ml,Rumah Tangga,1,21500,21500,Cirebon,Selesai,QRIS
+ORD-2026-0169,2026-03-27,Toko Offline,Basreng Pedas Daun Jeruk,Makanan,2,13000,26000,Bandung,Selesai,COD
+ORD-2026-0322,2026-04-23,Website,Matcha Latte 500ml,Minuman,1,34000,34000,Jakarta,Selesai,COD
+ORD-2026-0370,2026-04-13,Shopee,Kaos Polos Katun,Fashion,2,56500,113000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0330,2026-05-07,Shopee,Kaos Polos Katun,Fashion,3,53000,159000,Yogyakarta,Selesai,QRIS
+ORD-2026-0212,2026-05-08,WhatsApp,Kopi Gula Aren 1L,Minuman,2,25500,51000,Bandung,Selesai,E-Wallet
+ORD-2026-0119,2026-01-06,WhatsApp,Serum Vitamin C 20ml,Kecantikan,2,85000,170000,Yogyakarta,Selesai,COD
+ORD-2026-0052,2026-04-14,Tokopedia,Serum Vitamin C 20ml,Kecantikan,1,85000,85000,Surabaya,Selesai,COD
+ORD-2026-0111,2026-03-28,TikTok Shop,Tas Selempang Kulit,Fashion,1,173000,173000,Bandung,Selesai,QRIS
+ORD-2026-0040,2026-06-26,WhatsApp,Matcha Latte 500ml,Minuman,2,34000,68000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0156,2026-01-20,Website,Powerbank 10000mAh,Elektronik,2,181500,363000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0345,2026-03-09,Shopee,Kopi Gula Aren 1L,Minuman,4,27000,108000,Surabaya,Selesai,COD
+ORD-2026-0451,2026-02-03,TikTok Shop,Keripik Singkong Balado,Makanan,1,16500,16500,Jakarta,Selesai,QRIS
+ORD-2026-0138,2026-06-07,Toko Offline,Hoodie Polos,Fashion,3,138500,415500,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0189,2026-06-11,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,1,23000,23000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0213,2026-03-18,Tokopedia,Charger 25W,Elektronik,2,92000,184000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0401,2026-05-14,Shopee,Charger 25W,Elektronik,2,106500,213000,Surabaya,Dibatalkan,QRIS
+ORD-2026-0032,2026-06-08,Toko Offline,Teh Melati Premium,Minuman,2,18000,36000,Bandung,Selesai,COD
+ORD-2026-0332,2026-04-23,Tokopedia,Kue Kering Nastar 250g,Makanan,5,44500,222500,Indramayu,Dibatalkan,E-Wallet
+ORD-2026-0491,2026-06-11,Shopee,Powerbank 10000mAh,Elektronik,1,175000,175000,Jakarta,Selesai,COD
+ORD-2026-0420,2026-06-14,Shopee,Serum Vitamin C 20ml,Kecantikan,3,95500,286500,Surabaya,Selesai,Transfer Bank
+ORD-2026-0114,2026-01-08,Toko Offline,Serum Vitamin C 20ml,Kecantikan,3,85500,256500,Bandung,Selesai,QRIS
+ORD-2026-0320,2026-05-20,Website,Tas Selempang Kulit,Fashion,1,201000,201000,Jakarta,Selesai,QRIS
+ORD-2026-0486,2026-01-07,WhatsApp,Serum Vitamin C 20ml,Kecantikan,3,87000,261000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0132,2026-05-20,WhatsApp,Sunscreen SPF 50,Kecantikan,2,59500,119000,Bandung,Retur,E-Wallet
+ORD-2026-0339,2026-06-07,TikTok Shop,Earbuds TWS,Elektronik,3,136500,409500,Jakarta,Selesai,QRIS
+ORD-2026-0308,2026-03-18,Toko Offline,Matcha Latte 500ml,Minuman,2,29000,58000,Bandung,Selesai,E-Wallet
+ORD-2026-0337,2026-03-18,Toko Offline,Sunscreen SPF 50,Kecantikan,3,68500,205500,Jakarta,Retur,Transfer Bank
+ORD-2026-0051,2026-06-28,Shopee,Charger 25W,Elektronik,1,97500,97500,Indramayu,Selesai,E-Wallet
+ORD-2026-0351,2026-01-31,TikTok Shop,Tas Selempang Kulit,Fashion,1,200500,200500,Bandung,Selesai,COD
+ORD-2026-0344,2026-04-04,Tokopedia,Earbuds TWS,Elektronik,1,148000,148000,Indramayu,Selesai,QRIS
+ORD-2026-0362,2026-04-16,TikTok Shop,Lampu LED 10W,Rumah Tangga,1,38500,38500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0104,2026-03-04,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,1,20500,20500,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0067,2026-06-14,Tokopedia,Matcha Latte 500ml,Minuman,3,30000,90000,Bandung,Selesai,QRIS
+ORD-2026-0023,2026-03-04,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,3,20500,61500,Jakarta,Selesai,QRIS
+ORD-2026-0035,2026-01-18,Website,Sunscreen SPF 50,Kecantikan,1,60500,60500,Cirebon,Selesai,QRIS
+ORD-2026-0268,2026-05-03,Shopee,Kaos Polos Katun,Fashion,4,53000,212000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0050,2026-06-09,Shopee,Lip Tint,Kecantikan,3,47000,141000,Bandung,Selesai,QRIS
+ORD-2026-0499,2026-03-26,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,2,21000,42000,Bandung,Selesai,Transfer Bank
+ORD-2026-0210,2026-06-18,TikTok Shop,Kue Kering Nastar 250g,Makanan,4,43500,174000,Indramayu,Selesai,E-Wallet
+ORD-2026-0363,2026-01-20,Tokopedia,Charger 25W,Elektronik,1,102000,102000,Jakarta,Selesai,E-Wallet
+ORD-2026-0283,2026-06-27,WhatsApp,Kaos Polos Katun,Fashion,2,50000,100000,Jakarta,Dibatalkan,E-Wallet
+ORD-2026-0255,2026-04-06,WhatsApp,Earbuds TWS,Elektronik,1,160000,160000,Indramayu,Selesai,COD
+ORD-2026-0338,2026-05-25,Toko Offline,Lampu LED 10W,Rumah Tangga,2,34500,69000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0199,2026-06-16,Shopee,Lip Tint,Kecantikan,5,40500,202500,Jakarta,Selesai,E-Wallet
+ORD-2026-0276,2026-01-18,TikTok Shop,Hoodie Polos,Fashion,1,129000,129000,Bandung,Selesai,COD
+ORD-2026-0033,2026-03-03,Shopee,Lip Tint,Kecantikan,1,46500,46500,Surabaya,Dibatalkan,E-Wallet
+ORD-2026-0123,2026-03-25,TikTok Shop,Serum Vitamin C 20ml,Kecantikan,1,82500,82500,Yogyakarta,Retur,QRIS
+ORD-2026-0187,2026-04-02,TikTok Shop,Kopi Gula Aren 1L,Minuman,1,26000,26000,Semarang,Selesai,COD
+ORD-2026-0095,2026-06-03,Toko Offline,Matcha Latte 500ml,Minuman,1,31000,31000,Bandung,Selesai,E-Wallet
+ORD-2026-0195,2026-04-25,Toko Offline,Sunscreen SPF 50,Kecantikan,3,63000,189000,Indramayu,Selesai,E-Wallet
+ORD-2026-0260,2026-04-13,Tokopedia,Teh Melati Premium,Minuman,2,19000,38000,Bekasi,Selesai,E-Wallet
+ORD-2026-0188,2026-02-04,Toko Offline,Lip Tint,Kecantikan,2,48000,96000,Jakarta,Selesai,QRIS
+ORD-2026-0152,2026-04-17,Shopee,Powerbank 10000mAh,Elektronik,3,165000,495000,Surabaya,Selesai,COD
+ORD-2026-0231,2026-06-06,Tokopedia,Tas Selempang Kulit,Fashion,4,180500,722000,Bandung,Dibatalkan,E-Wallet
+ORD-2026-0429,2026-04-29,Website,Serum Vitamin C 20ml,Kecantikan,2,95500,191000,Yogyakarta,Dibatalkan,Transfer Bank
+ORD-2026-0272,2026-05-22,WhatsApp,Tas Selempang Kulit,Fashion,2,186000,372000,Jakarta,Selesai,QRIS
+ORD-2026-0503,2026-06-15,Tokopedia,Kue Kering Nastar 250g,Makanan,3,48000,144000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0284,2026-02-15,WhatsApp,Teh Melati Premium,Minuman,1,19500,19500,Yogyakarta,Selesai,COD
+ORD-2026-0168,2026-01-17,Shopee,Lip Tint,Kecantikan,2,44000,88000,Bandung,Selesai,E-Wallet
+ORD-2026-0141,2026-03-17,Tokopedia,Lampu LED 10W,Rumah Tangga,2,32000,64000,Bekasi,Selesai,COD
+ORD-2026-0240,2026-04-12,TikTok Shop,Teh Melati Premium,Minuman,1,19000,19000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0179,2026-04-26,WhatsApp,Hoodie Polos,Fashion,4,127000,508000,Surabaya,Selesai,QRIS
+ORD-2026-0447,2026-04-29,Toko Offline,Tas Selempang Kulit,Fashion,3,203000,609000,Cirebon,Selesai,COD
+ORD-2026-0483,2026-03-31,Shopee,Matcha Latte 500ml,Minuman,1,31000,31000,Bandung,Selesai,COD
+ORD-2026-0121,2026-06-12,Shopee,Hoodie Polos,Fashion,1,135500,135500,Bekasi,Selesai,Transfer Bank
+ORD-2026-0251,2026-01-30,TikTok Shop,Powerbank 10000mAh,Elektronik,2,178500,357000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0278,2026-01-05,Tokopedia,Serum Vitamin C 20ml,Kecantikan,2,88000,176000,Indramayu,Selesai,E-Wallet
+ORD-2026-0151,2026-01-14,Shopee,Matcha Latte 500ml,Minuman,3,29000,87000,Jakarta,Selesai,QRIS
+ORD-2026-0371,2026-01-17,Shopee,Kopi Gula Aren 1L,Minuman,2,26500,53000,Jakarta,Selesai,E-Wallet
+ORD-2026-0249,2026-03-05,TikTok Shop,Kaos Polos Katun,Fashion,2,58000,116000,Yogyakarta,Selesai,QRIS
+ORD-2026-0021,2026-03-28,Toko Offline,Matcha Latte 500ml,Minuman,2,32500,65000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0442,2026-06-19,Tokopedia,Keripik Singkong Balado,Makanan,2,15500,31000,Surabaya,Dibatalkan,QRIS
+ORD-2026-0069,2026-03-31,Shopee,Teh Melati Premium,Minuman,1,19500,19500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0184,2026-06-02,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,2,22500,45000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0334,2026-01-14,Shopee,Kue Kering Nastar 250g,Makanan,1,47000,47000,Bandung,Selesai,COD
+ORD-2026-0316,2026-05-23,Shopee,Kue Kering Nastar 250g,Makanan,1,42000,42000,Cirebon,Selesai,E-Wallet
+ORD-2026-0444,2026-04-02,TikTok Shop,Kaos Polos Katun,Fashion,1,50000,50000,Surabaya,Selesai,E-Wallet
+ORD-2026-0477,2026-01-04,TikTok Shop,Teh Melati Premium,Minuman,1,19500,19500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0178,2026-03-14,Toko Offline,Keripik Singkong Balado,Makanan,1,15000,15000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0364,2026-06-29,Website,Charger 25W,Elektronik,1,98000,98000,Bandung,Dibatalkan,Transfer Bank
+ORD-2026-0286,2026-02-05,TikTok Shop,Charger 25W,Elektronik,2,90500,181000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0163,2026-05-10,Toko Offline,Sunscreen SPF 50,Kecantikan,2,59000,118000,Bandung,Selesai,QRIS
+ORD-2026-0474,2026-02-07,Website,Tas Selempang Kulit,Fashion,2,181500,363000,Bekasi,Selesai,E-Wallet
+ORD-2026-0250,2026-01-16,Website,Keripik Singkong Balado,Makanan,4,14000,56000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0055,2026-02-20,Shopee,Hoodie Polos,Fashion,1,141500,141500,Semarang,Selesai,QRIS
+ORD-2026-0275,2026-05-15,Toko Offline,Teh Melati Premium,Minuman,3,19500,58500,Semarang,Selesai,QRIS
+ORD-2026-0360,2026-01-01,TikTok Shop,Lip Tint,Kecantikan,1,47000,47000,Bandung,Selesai,E-Wallet
+ORD-2026-0079,2026-05-23,Toko Offline,Tas Selempang Kulit,Fashion,4,173500,694000,Bekasi,Selesai,COD
+ORD-2026-0331,2026-06-24,TikTok Shop,Lip Tint,Kecantikan,1,46000,46000,Cirebon,Selesai,E-Wallet
+ORD-2026-0183,2026-03-02,Shopee,Serum Vitamin C 20ml,Kecantikan,1,87500,87500,Bekasi,Selesai,Transfer Bank
+ORD-2026-0478,2026-05-31,Tokopedia,Sunscreen SPF 50,Kecantikan,2,68500,137000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0031,2026-06-02,Toko Offline,Matcha Latte 500ml,Minuman,3,31500,94500,Indramayu,Selesai,QRIS
+ORD-2026-0321,2026-01-27,TikTok Shop,Earbuds TWS,Elektronik,2,141500,283000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0174,2026-04-23,Toko Offline,Kue Kering Nastar 250g,Makanan,1,47000,47000,Indramayu,Selesai,COD
+ORD-2026-0496,2026-03-20,Shopee,Matcha Latte 500ml,Minuman,2,33500,67000,Jakarta,Dibatalkan,E-Wallet
+ORD-2026-0352,2026-05-08,Tokopedia,Matcha Latte 500ml,Minuman,1,32000,32000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0473,2026-04-08,Shopee,Kopi Gula Aren 1L,Minuman,2,23500,47000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0463,2026-02-12,Tokopedia,Teh Melati Premium,Minuman,3,19000,57000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0081,2026-05-02,Tokopedia,Sunscreen SPF 50,Kecantikan,1,71500,71500,Yogyakarta,Selesai,QRIS
+ORD-2026-0434,2026-04-20,WhatsApp,Charger 25W,Elektronik,1,90000,90000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0046,2026-03-13,Shopee,Matcha Latte 500ml,Minuman,2,33000,66000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0462,2026-01-01,Shopee,Hoodie Polos,Fashion,3,141000,423000,Bandung,Selesai,COD
+ORD-2026-0080,2026-06-15,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,1,20000,20000,Bandung,Selesai,Transfer Bank
+ORD-2026-0306,2026-01-27,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,4,20000,80000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0244,2026-04-20,Tokopedia,Charger 25W,Elektronik,1,102500,102500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0354,2026-05-01,Shopee,Teh Melati Premium,Minuman,4,17000,68000,Indramayu,Selesai,E-Wallet
+ORD-2026-0298,2026-03-25,Shopee,Hoodie Polos,Fashion,3,126000,378000,Jakarta,Selesai,QRIS
+ORD-2026-0411,2026-02-04,Shopee,Hoodie Polos,Fashion,2,136000,272000,Bandung,Selesai,QRIS
+ORD-2026-0475,2026-06-07,Website,Keripik Singkong Balado,Makanan,2,16000,32000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0125,2026-04-30,WhatsApp,Keripik Singkong Balado,Makanan,1,16500,16500,Cirebon,Selesai,E-Wallet
+ORD-2026-0203,2026-04-03,Tokopedia,Kue Kering Nastar 250g,Makanan,1,42500,42500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0062,2026-04-09,TikTok Shop,Hoodie Polos,Fashion,2,118000,236000,Surabaya,Selesai,QRIS
+ORD-2026-0142,2026-04-21,Tokopedia,Kaos Polos Katun,Fashion,1,53000,53000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0232,2026-06-30,Shopee,Serum Vitamin C 20ml,Kecantikan,2,85500,171000,Bandung,Dibatalkan,COD
+ORD-2026-0471,2026-05-09,Tokopedia,Kue Kering Nastar 250g,Makanan,2,47000,94000,Bekasi,Selesai,QRIS
+ORD-2026-0167,2026-04-06,WhatsApp,Sunscreen SPF 50,Kecantikan,1,68500,68500,Tidak diketahui,Selesai,QRIS
+ORD-2026-0223,2026-05-13,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,2,22000,44000,Bandung,Selesai,Transfer Bank
+ORD-2026-0058,2026-04-27,Toko Offline,Keripik Singkong Balado,Makanan,2,15000,30000,Yogyakarta,Selesai,COD
+ORD-2026-0469,2026-03-18,Website,Lampu LED 10W,Rumah Tangga,2,33500,67000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0342,2026-03-17,TikTok Shop,Charger 25W,Elektronik,3,105000,315000,Bandung,Selesai,Transfer Bank
+ORD-2026-0185,2026-03-03,Tokopedia,Sunscreen SPF 50,Kecantikan,1,67000,67000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0427,2026-02-02,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,2,22500,45000,Indramayu,Dibatalkan,E-Wallet
+ORD-2026-0153,2026-05-15,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,1,21500,21500,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0498,2026-05-21,Tokopedia,Teh Melati Premium,Minuman,2,17000,34000,Jakarta,Selesai,COD
+ORD-2026-0247,2026-06-30,TikTok Shop,Lampu LED 10W,Rumah Tangga,2,36000,72000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0140,2026-06-05,Shopee,Lip Tint,Kecantikan,1,46000,46000,Yogyakarta,Selesai,QRIS
+ORD-2026-0282,2026-06-15,TikTok Shop,Earbuds TWS,Elektronik,2,159500,319000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0382,2026-01-01,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,2,23500,47000,Bandung,Selesai,E-Wallet
+ORD-2026-0022,2026-01-09,Website,Matcha Latte 500ml,Minuman,1,30500,30500,Semarang,Selesai,Transfer Bank
+ORD-2026-0476,2026-06-27,TikTok Shop,Serum Vitamin C 20ml,Kecantikan,4,87000,348000,Indramayu,Retur,Transfer Bank
+ORD-2026-0323,2026-02-12,Tokopedia,Earbuds TWS,Elektronik,3,158500,475500,Cirebon,Selesai,QRIS
+ORD-2026-0063,2026-04-18,Shopee,Kaos Polos Katun,Fashion,3,60000,180000,Jakarta,Dibatalkan,QRIS
+ORD-2026-0166,2026-05-10,TikTok Shop,Matcha Latte 500ml,Minuman,1,33500,33500,Indramayu,Selesai,QRIS
+ORD-2026-0466,2026-05-30,Tokopedia,Earbuds TWS,Elektronik,2,161500,323000,Jakarta,Selesai,COD
+ORD-2026-0200,2026-03-09,TikTok Shop,Keripik Singkong Balado,Makanan,2,14000,28000,Semarang,Selesai,E-Wallet
+ORD-2026-0243,2026-01-04,TikTok Shop,Kue Kering Nastar 250g,Makanan,3,45500,136500,Bekasi,Selesai,E-Wallet
+ORD-2026-0341,2026-06-26,Toko Offline,Serum Vitamin C 20ml,Kecantikan,3,95500,286500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0049,2026-05-18,TikTok Shop,Lampu LED 10W,Rumah Tangga,4,36500,146000,Jakarta,Selesai,E-Wallet
+ORD-2026-0455,2026-04-21,TikTok Shop,Keripik Singkong Balado,Makanan,1,14500,14500,Semarang,Selesai,E-Wallet
+ORD-2026-0377,2026-06-02,Shopee,Lip Tint,Kecantikan,3,47500,142500,Jakarta,Retur,QRIS
+ORD-2026-0236,2026-03-04,Toko Offline,Hoodie Polos,Fashion,4,122000,488000,Bandung,Selesai,Transfer Bank
+ORD-2026-0102,2026-02-10,Shopee,Hoodie Polos,Fashion,1,126500,126500,Bandung,Selesai,Transfer Bank
+ORD-2026-0018,2026-01-15,Shopee,Hoodie Polos,Fashion,2,118000,236000,Bekasi,Selesai,E-Wallet
+ORD-2026-0378,2026-02-10,Toko Offline,Hoodie Polos,Fashion,2,123000,246000,Cirebon,Dibatalkan,Transfer Bank
+ORD-2026-0127,2026-06-13,WhatsApp,Charger 25W,Elektronik,1,93500,93500,Jakarta,Dibatalkan,QRIS
+ORD-2026-0227,2026-02-13,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,2,23000,46000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0395,2026-02-18,Shopee,Kaos Polos Katun,Fashion,2,59500,119000,Yogyakarta,Selesai,Transfer Bank
+ORD-2026-0198,2026-06-23,Tokopedia,Basreng Pedas Daun Jeruk,Makanan,1,12000,12000,Jakarta,Selesai,QRIS
+ORD-2026-0394,2026-06-30,Toko Offline,Sabun Cuci Piring 800ml,Rumah Tangga,4,20500,82000,Cirebon,Selesai,Transfer Bank
+ORD-2026-0007,2026-04-08,Shopee,Keripik Singkong Balado,Makanan,2,14500,29000,Bandung,Selesai,Transfer Bank
+ORD-2026-0425,2026-05-30,TikTok Shop,Teh Melati Premium,Minuman,2,17000,34000,Bekasi,Selesai,QRIS
+ORD-2026-0196,2026-01-20,TikTok Shop,Teh Melati Premium,Minuman,1,18000,18000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0419,2026-05-02,WhatsApp,Kopi Gula Aren 1L,Minuman,2,25500,51000,Jakarta,Selesai,E-Wallet
+ORD-2026-0129,2026-03-19,WhatsApp,Teh Melati Premium,Minuman,1,17000,17000,Yogyakarta,Selesai,QRIS
+ORD-2026-0431,2026-03-29,Shopee,Kaos Polos Katun,Fashion,2,59500,119000,Surabaya,Selesai,COD
+ORD-2026-0099,2026-04-27,Toko Offline,Teh Melati Premium,Minuman,1,16500,16500,Bekasi,Selesai,E-Wallet
+ORD-2026-0093,2026-03-10,Website,Basreng Pedas Daun Jeruk,Makanan,1,11000,11000,Bandung,Selesai,QRIS
+ORD-2026-0241,2026-05-26,Tokopedia,Serum Vitamin C 20ml,Kecantikan,4,86000,344000,Surabaya,Selesai,QRIS
+ORD-2026-0037,2026-05-22,Shopee,Keripik Singkong Balado,Makanan,1,14000,14000,Bandung,Selesai,E-Wallet
+ORD-2026-0201,2026-02-01,Toko Offline,Kaos Polos Katun,Fashion,1,51500,51500,Bekasi,Retur,E-Wallet
+ORD-2026-0398,2026-05-01,Tokopedia,Charger 25W,Elektronik,2,91000,182000,Yogyakarta,Selesai,E-Wallet
+ORD-2026-0137,2026-05-15,Toko Offline,Earbuds TWS,Elektronik,1,147500,147500,Bandung,Selesai,QRIS
+ORD-2026-0029,2026-02-09,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,1,20000,20000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0432,2026-05-05,Shopee,Matcha Latte 500ml,Minuman,5,31000,155000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0042,2026-04-01,TikTok Shop,Keripik Singkong Balado,Makanan,3,14500,43500,Semarang,Selesai,E-Wallet
+ORD-2026-0170,2026-06-02,TikTok Shop,Basreng Pedas Daun Jeruk,Makanan,1,12000,12000,Semarang,Selesai,Transfer Bank
+ORD-2026-0017,2026-01-01,Tokopedia,Lampu LED 10W,Rumah Tangga,2,32500,65000,Bandung,Retur,E-Wallet
+ORD-2026-0406,2026-06-29,TikTok Shop,Kopi Gula Aren 1L,Minuman,2,24500,49000,Surabaya,Selesai,QRIS
+ORD-2026-0357,2026-03-14,TikTok Shop,Powerbank 10000mAh,Elektronik,1,164000,164000,Tidak diketahui,Selesai,Transfer Bank
+ORD-2026-0238,2026-05-03,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,3,21000,63000,Bandung,Selesai,COD
+ORD-2026-0191,2026-03-15,Shopee,Kaos Polos Katun,Fashion,3,59000,177000,Bandung,Selesai,QRIS
+ORD-2026-0410,2026-01-06,Shopee,Sunscreen SPF 50,Kecantikan,3,62500,187500,Cirebon,Selesai,COD
+ORD-2026-0383,2026-01-16,Toko Offline,Lip Tint,Kecantikan,2,49000,98000,Bekasi,Selesai,E-Wallet
+ORD-2026-0176,2026-04-29,TikTok Shop,Powerbank 10000mAh,Elektronik,3,179000,537000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0112,2026-06-10,TikTok Shop,Lip Tint,Kecantikan,3,48500,145500,Jakarta,Selesai,QRIS
+ORD-2026-0253,2026-01-01,TikTok Shop,Tas Selempang Kulit,Fashion,2,172000,344000,Bandung,Selesai,E-Wallet
+ORD-2026-0487,2026-03-24,Tokopedia,Kaos Polos Katun,Fashion,4,51500,206000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0047,2026-02-15,Tokopedia,Tas Selempang Kulit,Fashion,5,171500,857500,Yogyakarta,Selesai,COD
+ORD-2026-0120,2026-06-05,TikTok Shop,Teh Melati Premium,Minuman,3,19500,58500,Bekasi,Selesai,E-Wallet
+ORD-2026-0005,2026-01-12,TikTok Shop,Tas Selempang Kulit,Fashion,2,207000,414000,Bandung,Selesai,E-Wallet
+ORD-2026-0373,2026-06-24,Tokopedia,Charger 25W,Elektronik,1,107000,107000,Bandung,Selesai,Transfer Bank
+ORD-2026-0225,2026-03-26,TikTok Shop,Sunscreen SPF 50,Kecantikan,5,66000,330000,Bekasi,Selesai,COD
+ORD-2026-0145,2026-06-21,Toko Offline,Lip Tint,Kecantikan,1,46500,46500,Bekasi,Selesai,COD
+ORD-2026-0053,2026-04-24,Tokopedia,Powerbank 10000mAh,Elektronik,1,178000,178000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0096,2026-06-22,Website,Kopi Gula Aren 1L,Minuman,2,26500,53000,Jakarta,Selesai,QRIS
+ORD-2026-0012,2026-04-03,Shopee,Charger 25W,Elektronik,5,99000,495000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0274,2026-04-28,Shopee,Sabun Cuci Piring 800ml,Rumah Tangga,3,20500,61500,Bekasi,Selesai,E-Wallet
+ORD-2026-0026,2026-05-21,Toko Offline,Powerbank 10000mAh,Elektronik,2,180500,361000,Jakarta,Selesai,COD
+ORD-2026-0078,2026-03-28,Toko Offline,Charger 25W,Elektronik,3,92500,277500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0165,2026-03-24,Tokopedia,Kaos Polos Katun,Fashion,2,60000,120000,Surabaya,Selesai,E-Wallet
+ORD-2026-0252,2026-05-12,Shopee,Basreng Pedas Daun Jeruk,Makanan,2,12000,24000,Semarang,Selesai,Transfer Bank
+ORD-2026-0319,2026-02-13,TikTok Shop,Serum Vitamin C 20ml,Kecantikan,2,94000,188000,Surabaya,Selesai,QRIS
+ORD-2026-0359,2026-02-08,Toko Offline,Hoodie Polos,Fashion,1,122000,122000,Bandung,Selesai,E-Wallet
+ORD-2026-0234,2026-03-16,Toko Offline,Basreng Pedas Daun Jeruk,Makanan,4,11000,44000,Indramayu,Selesai,COD
+ORD-2026-0327,2026-06-10,Shopee,Tas Selempang Kulit,Fashion,2,194000,388000,Cirebon,Selesai,QRIS
+ORD-2026-0057,2026-04-19,Shopee,Keripik Singkong Balado,Makanan,3,15500,46500,Surabaya,Selesai,E-Wallet
+ORD-2026-0149,2026-03-31,Toko Offline,Lip Tint,Kecantikan,3,45500,136500,Surabaya,Selesai,QRIS
+ORD-2026-0070,2026-06-09,Shopee,Kopi Gula Aren 1L,Minuman,1,26000,26000,Yogyakarta,Selesai,COD
+ORD-2026-0094,2026-04-23,Toko Offline,Serum Vitamin C 20ml,Kecantikan,2,92500,185000,Indramayu,Selesai,QRIS
+ORD-2026-0437,2026-06-02,Tokopedia,Lampu LED 10W,Rumah Tangga,1,36500,36500,Jakarta,Retur,QRIS
+ORD-2026-0097,2026-02-16,WhatsApp,Tas Selempang Kulit,Fashion,1,201000,201000,Indramayu,Selesai,QRIS
+ORD-2026-0415,2026-03-12,Shopee,Kaos Polos Katun,Fashion,2,54000,108000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0273,2026-05-08,Tokopedia,Hoodie Polos,Fashion,4,125000,500000,Bekasi,Selesai,COD
+ORD-2026-0381,2026-05-07,Tokopedia,Kaos Polos Katun,Fashion,1,50000,50000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0333,2026-02-10,Website,Serum Vitamin C 20ml,Kecantikan,3,82000,246000,Bandung,Selesai,COD
+ORD-2026-0292,2026-06-02,Tokopedia,Matcha Latte 500ml,Minuman,1,31500,31500,Bandung,Selesai,Transfer Bank
+ORD-2026-0246,2026-03-08,TikTok Shop,Kopi Gula Aren 1L,Minuman,2,23000,46000,Jakarta,Selesai,QRIS
+ORD-2026-0433,2026-05-28,TikTok Shop,Kue Kering Nastar 250g,Makanan,2,47500,95000,Jakarta,Selesai,QRIS
+ORD-2026-0270,2026-04-08,Tokopedia,Serum Vitamin C 20ml,Kecantikan,2,85500,171000,Bandung,Dibatalkan,QRIS
+ORD-2026-0226,2026-06-02,Tokopedia,Kopi Gula Aren 1L,Minuman,5,26500,132500,Bekasi,Selesai,COD
+ORD-2026-0388,2026-06-13,Tokopedia,Hoodie Polos,Fashion,4,119500,478000,Bekasi,Selesai,E-Wallet
+ORD-2026-0256,2026-06-17,Website,Basreng Pedas Daun Jeruk,Makanan,1,13000,13000,Surabaya,Selesai,E-Wallet
+ORD-2026-0405,2026-01-18,Toko Offline,Lip Tint,Kecantikan,2,45500,91000,Cirebon,Selesai,E-Wallet
+ORD-2026-0422,2026-03-18,TikTok Shop,Serum Vitamin C 20ml,Kecantikan,2,86000,172000,Bandung,Selesai,Transfer Bank
+ORD-2026-0194,2026-01-27,Toko Offline,Lip Tint,Kecantikan,2,43500,87000,Semarang,Selesai,COD
+ORD-2026-0008,2026-06-05,TikTok Shop,Matcha Latte 500ml,Minuman,2,30500,61000,Surabaya,Selesai,E-Wallet
+ORD-2026-0237,2026-01-26,TikTok Shop,Sabun Cuci Piring 800ml,Rumah Tangga,1,24000,24000,Indramayu,Selesai,COD
+ORD-2026-0300,2026-04-15,TikTok Shop,Matcha Latte 500ml,Minuman,1,30500,30500,Bandung,Selesai,QRIS
+ORD-2026-0010,2026-02-24,WhatsApp,Matcha Latte 500ml,Minuman,2,33500,67000,Jakarta,Selesai,E-Wallet
+ORD-2026-0307,2026-04-27,TikTok Shop,Lip Tint,Kecantikan,2,43500,87000,Jakarta,Selesai,QRIS
+ORD-2026-0489,2026-06-15,Website,Earbuds TWS,Elektronik,1,154500,154500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0504,2026-01-20,WhatsApp,Matcha Latte 500ml,Minuman,3,33000,99000,Cirebon,Selesai,COD
+ORD-2026-0009,2026-06-25,Shopee,Hoodie Polos,Fashion,3,117500,352500,Cirebon,Selesai,QRIS
+ORD-2026-0353,2026-05-27,TikTok Shop,Keripik Singkong Balado,Makanan,1,15500,15500,Jakarta,Selesai,Transfer Bank
+ORD-2026-0001,2026-01-07,TikTok Shop,Keripik Singkong Balado,Makanan,1,14000,14000,Jakarta,Selesai,QRIS
+ORD-2026-0267,2026-04-07,TikTok Shop,Tas Selempang Kulit,Fashion,2,203000,406000,Jakarta,Selesai,COD
+ORD-2026-0423,2026-02-18,Shopee,Serum Vitamin C 20ml,Kecantikan,3,96000,288000,Cirebon,Selesai,QRIS
+ORD-2026-0453,2026-05-04,WhatsApp,Basreng Pedas Daun Jeruk,Makanan,1,12000,12000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0092,2026-03-09,TikTok Shop,Hoodie Polos,Fashion,2,133000,266000,Indramayu,Selesai,QRIS
+ORD-2026-0233,2026-03-15,Toko Offline,Tas Selempang Kulit,Fashion,2,184500,369000,Indramayu,Selesai,E-Wallet
+ORD-2026-0494,2026-04-11,TikTok Shop,Basreng Pedas Daun Jeruk,Makanan,3,11500,34500,Semarang,Selesai,E-Wallet
+ORD-2026-0356,2026-06-22,WhatsApp,Lampu LED 10W,Rumah Tangga,1,37000,37000,Indramayu,Dibatalkan,Transfer Bank
+ORD-2026-0318,2026-04-24,Tokopedia,Earbuds TWS,Elektronik,1,135000,135000,Bekasi,Selesai,Transfer Bank
+ORD-2026-0446,2026-05-11,Toko Offline,Matcha Latte 500ml,Minuman,2,34500,69000,Semarang,Selesai,E-Wallet
+ORD-2026-0182,2026-01-05,Shopee,Matcha Latte 500ml,Minuman,3,32500,97500,Bekasi,Selesai,Transfer Bank
+ORD-2026-0479,2026-02-17,WhatsApp,Matcha Latte 500ml,Minuman,2,29500,59000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0139,2026-05-03,Website,Teh Melati Premium,Minuman,1,16500,16500,Bekasi,Selesai,E-Wallet
+ORD-2026-0456,2026-01-03,TikTok Shop,Teh Melati Premium,Minuman,1,19500,19500,Cirebon,Selesai,Transfer Bank
+ORD-2026-0279,2026-02-08,Shopee,Lampu LED 10W,Rumah Tangga,2,33500,67000,Bandung,Selesai,Transfer Bank
+ORD-2026-0488,2026-02-23,TikTok Shop,Matcha Latte 500ml,Minuman,3,34500,103500,Surabaya,Selesai,QRIS
+ORD-2026-0366,2026-03-20,Tokopedia,Powerbank 10000mAh,Elektronik,3,164500,493500,Cirebon,Selesai,COD
+ORD-2026-0036,2026-01-03,TikTok Shop,Lampu LED 10W,Rumah Tangga,2,38000,76000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0030,2026-05-30,Tokopedia,Teh Melati Premium,Minuman,4,18000,72000,Jakarta,Selesai,E-Wallet
+ORD-2026-0175,2026-03-01,Tokopedia,Powerbank 10000mAh,Elektronik,1,190000,190000,Surabaya,Selesai,QRIS
+ORD-2026-0135,2026-06-02,Toko Offline,Basreng Pedas Daun Jeruk,Makanan,3,11000,33000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0130,2026-05-31,TikTok Shop,Earbuds TWS,Elektronik,1,146500,146500,Jakarta,Selesai,QRIS
+ORD-2026-0454,2026-05-28,TikTok Shop,Lampu LED 10W,Rumah Tangga,1,38000,38000,Cirebon,Selesai,COD
+ORD-2026-0291,2026-01-23,Shopee,Basreng Pedas Daun Jeruk,Makanan,1,12000,12000,Surabaya,Selesai,QRIS
+ORD-2026-0254,2026-05-01,Toko Offline,Matcha Latte 500ml,Minuman,1,33500,33500,Bekasi,Retur,QRIS
+ORD-2026-0235,2026-02-21,Website,Kaos Polos Katun,Fashion,1,55500,55500,Bandung,Selesai,COD
+ORD-2026-0317,2026-05-05,Toko Offline,Kopi Gula Aren 1L,Minuman,3,27500,82500,Yogyakarta,Selesai,COD
+ORD-2026-0400,2026-01-22,TikTok Shop,Keripik Singkong Balado,Makanan,3,14500,43500,Bekasi,Selesai,Transfer Bank
+ORD-2026-0087,2026-01-19,Tokopedia,Sabun Cuci Piring 800ml,Rumah Tangga,2,20500,41000,Cirebon,Dibatalkan,Transfer Bank
+ORD-2026-0160,2026-03-02,Toko Offline,Basreng Pedas Daun Jeruk,Makanan,1,11000,11000,Jakarta,Selesai,Transfer Bank
+ORD-2026-0269,2026-05-03,WhatsApp,Keripik Singkong Balado,Makanan,2,15500,31000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0107,2026-04-27,WhatsApp,Charger 25W,Elektronik,3,108500,325500,Bandung,Selesai,E-Wallet
+ORD-2026-0027,2026-02-12,Shopee,Hoodie Polos,Fashion,2,138500,277000,Indramayu,Selesai,Transfer Bank
+ORD-2026-0056,2026-06-28,Shopee,Kaos Polos Katun,Fashion,1,51000,51000,Semarang,Dibatalkan,E-Wallet
+ORD-2026-0066,2026-04-30,WhatsApp,Kue Kering Nastar 250g,Makanan,5,45500,227500,Indramayu,Selesai,COD
+ORD-2026-0098,2026-06-21,Toko Offline,Lip Tint,Kecantikan,1,44000,44000,Surabaya,Selesai,QRIS
+ORD-2026-0106,2026-05-31,Tokopedia,Serum Vitamin C 20ml,Kecantikan,2,95500,191000,Surabaya,Selesai,Transfer Bank
+ORD-2026-0407,2026-01-28,Tokopedia,Keripik Singkong Balado,Makanan,1,14500,14500,Yogyakarta,Selesai,QRIS
+ORD-2026-0171,2026-01-24,TikTok Shop,Lampu LED 10W,Rumah Tangga,1,34000,34000,Bandung,Selesai,Transfer Bank
+ORD-2026-0216,2026-06-07,Shopee,Charger 25W,Elektronik,5,107000,535000,Cirebon,Dibatalkan,COD
+ORD-2026-0082,2026-03-06,Shopee,Serum Vitamin C 20ml,Kecantikan,2,85500,171000,Bekasi,Dibatalkan,COD
